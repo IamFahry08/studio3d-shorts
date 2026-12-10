@@ -1,0 +1,45 @@
+{
+  "project_slug": "starter-demo-gyro-turbine",
+  "language": "en",
+  "fps": 30,
+  "duration_sec": 36.0,
+  "total_frames": 1080,
+  "watermark": "",
+  "caption_accent": "gold",
+  "render_profile": "auto",
+  "acts": [
+    {
+      "id": "act1_hook",
+      "start_sec": 0.0,
+      "end_sec": 6.0,
+      "station_x": 0.0,
+      "narration_en": "Wait, what happens if you seal a spinning copper rotor inside a glass vacuum chamber?",
+      "narration_id": "Woi, apa jadinya kalau rotor tembaga yang terus berputar kamu kurung di tabung kaca vakum?",
+      "visual_action": "Hero glass chamber centered on satin lab bench; camera creeps in smoothly while copper core spins up.",
+      "diagram_elements": ["green upward lift vector arrow", "red downward gravity arrow"],
+      "meme_drop": false
+    },
+    {
+      "id": "act2_mechanism",
+      "start_sec": 6.0,
+      "end_sec": 18.0,
+      "station_x": 0.0,
+      "narration_en": "Without air drag slowing it down, every turn builds magnetic voltage along the outer steel rings.",
+      "narration_id": "Tanpa gesekan udara yang mengerem, tiap putarannya langsung memicu tegangan magnet di cincin baja luar.",
+      "visual_action": "Macro push-in onto the glass wall and copper windings; Child Of rotor disc accelerates smoothly.",
+      "diagram_elements": ["cyan rotation arc"],
+      "meme_drop": true
+    },
+    {
+      "id": "act3_payoff",
+      "start_sec": 18.0,
+      "end_sec": 36.0,
+      "station_x": 0.0,
+      "narration_en": "Push the speed too far and centrifugal force rips the core apart long before you get free power.",
+      "narration_id": "Kalau putarannya dipaksa terus, gaya sentrifugal bakal merobek rotornya jauh sebelum listrik gratis tercapai.",
+      "visual_action": "Wide hero reveal with subtle camera orbit and emissive tension vectors popping cleanly into view.",
+      "diagram_elements": ["red radial stress arrows"],
+      "meme_drop": false
+    }
+  ]
+}
